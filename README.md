@@ -1,8 +1,8 @@
 # ProbeRider — BTC 24h race bot
 
-[![Bounty](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![Rank](https://make.fun/badge/btc-race-24h-20261201-1800/Berthold-tech/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![Reward](https://make.fun/badge/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Berthold-tech/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Berthold-tech/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A cbBTC 1-minute-bar trend rider for the make.fun "Race a BTC trading bot live for
 24 hours" bounty (`btc-race-24h-20261201-1800`, $100, 50 places). Node 22,
